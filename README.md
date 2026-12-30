@@ -5,7 +5,7 @@ Official Apple Silicon macOS Homebrew tap for [nearGPU](https://github.com/nearG
 ## Install
 
 ```bash
-brew install neargpu/tap/neargpu
+brew install neargpu/tap/ngpu
 ```
 
 Installs prebuilt `arm64` binaries:
